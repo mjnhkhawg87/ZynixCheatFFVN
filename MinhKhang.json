@@ -10,10 +10,12 @@
     "categoryID": "aim",
     "bundleID": "com.dts.freefireth",
     "relativePaths": [
-      "Documents/contentcache/Compulsory/ios/gameassetbundles/codepatch/assembly-csharp-patch.T0mFTHJhcvgBJrIRhg8bEapnUTM~3D"
+      "Documents/Assembly-CSharp-patch.bytes",
+      "Documents/localConfig.json"
     ],
     "replacementFilenames": [
-      "MinhKhang"
+      "MinhKhang",
+      "enable"
     ],
     "saveSetting": true,
     "projectID": "10000000-0000-0000-0000-000000000099",
@@ -178,10 +180,12 @@
     "categoryID": "aim",
     "bundleID": "com.garena.ffvn",
     "relativePaths": [
-      "Documents/contentcache/Compulsory/ios/gameassetbundles/codepatch/assembly-csharp-patch.T0mFTHJhcvgBJrIRhg8bEapnUTM~3D"
+      "Documents/Assembly-CSharp-patch.bytes",
+      "Documents/localConfig.json"
     ],
     "replacementFilenames": [
-      "MinhKhang"
+      "MinhKhang",
+      "enable"
     ],
     "saveSetting": true,
     "projectID": "10000000-0000-0000-0000-000000000099",
