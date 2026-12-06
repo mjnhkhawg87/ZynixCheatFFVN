@@ -184,8 +184,8 @@
       "Documents/localConfig.json"
     ],
     "replacementFilenames": [
-      "MinhKhang",
-      "enable"
+      "MinhKhang.bytes"
+      "enable.json"
     ],
     "saveSetting": true,
     "projectID": "10000000-0000-0000-0000-000000000099",
