@@ -190,7 +190,7 @@
     "saveSetting": true,
     "projectID": "10000000-0000-0000-0000-000000000099",
     "isOn": false,
-    "buy": true
+    "buy": false
   },
   {
     "id": "ffvn-feature-2-ffvn",
